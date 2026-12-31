@@ -1,7 +1,7 @@
-# Gyliardson Keitison | ソフトウェア開発 | Full Stack・自動化・応用AI
+﻿# Gyliardson Keitison | ソフトウェア開発 | Full Stack・自動化・応用AI
 
 <div align="center">
-  <img src="profile-banner.jpg" alt="Gyliardson Keitison | Software Developer | Full Stack, Automation & Applied AI" width="100%">
+  <img src="profile-banner.gif" alt="Gyliardson Keitison | ソフトウェア開発者 / フルスタック · 自動化 · 応用AI" width="100%">
 </div>
 
 <div align="center">
@@ -46,6 +46,7 @@
 ## 主なプロジェクト
 
 ### MangaSensei
+
 **ローカルファーストの日本語マンガ学習ワークスペース**
 
 元のマンガ画像を保持したまま、OCRと決定論的な言語解析をローカルで実行する、プライバシー重視の読書・学習アプリです。React製リーダー、FastAPI、PostgreSQLキュー、ワーカー処理、capabilityベースの認可、Sudachi/JMdict、任意のGemini連携、Docker Compose、Full Stackテスト、CI、明示的なセキュリティ／プライバシー境界を備えています。
@@ -56,19 +57,33 @@
 
 ---
 
-### Threadwire
-**ローカルRuntime Controller & 開発Tooling**
+### L'Mere Studio
+
+**製菓店向けマルチテナントSaaS**
 
 TypeScript/Node.js 24で実装している開発中のMVPです。正規のChatGPT Classic runtimeをCDP経由で監督し、会話ルーティング、turnの直列実行、session／cold start recovery、保守的なresponse streaming、最終応答のreconciliation、localhost HTTP/SSE APIを提供します。独立した非公式プロジェクトです。
 
 `TypeScript` · `Node.js 24` · `CDP` · `HTTP/SSE` · `Testing`
 
-[**ソースコード**](https://github.com/Gyliardson/threadwire)
+[**デモ**](https://lmere-studio.vercel.app) · [**動画**](https://youtu.be/XpgxfHBhJoI)
+
+---
+
+### Little Mere News
+
+**AIで自動化されたテクノロジーニュースポータル**
+
+Pythonによる情報収集、LLMによる要約・翻訳、Next.jsの公開サイトとCMS、Supabase/PostgreSQL、ローカル＋クラウドのバッチ処理を組み合わせたバイリンガルニュースプラットフォームです。
+
+`Next.js` · `Python` · `Supabase` · `Llama 3` · `Docker`
+
+[**デモ**](https://little-mere-news.onrender.com/en) · [**ソースコード**](https://github.com/Gyliardson/little-mere-news)
 
 ---
 
 ### FinanceFlow
-**財務管理・自動化・正確性**
+
+**財務管理・自動化・OCR**
 
 React NativeとFastAPIで構成した財務アプリで、retryや障害時の正確性を重視しています。PostgreSQL RLS、正確なdecimal金額処理、永続的idempotency、非公開の領収書storage、OCR/AI境界、曖昧な結果のreconciliation、決定論的CI、独立したtrust verificationレイヤーを備えています。
 
@@ -79,7 +94,8 @@ React NativeとFastAPIで構成した財務アプリで、retryや障害時の�
 ---
 
 ### StudyFlash AI
-**決定論的な保証を備えたAI支援学習プラットフォーム**
+
+**AIを使ったアクティブラーニングプラットフォーム**
 
 Next.js、FastAPI、PostgreSQL/Prisma、Clerk認証で構成したFull Stack学習プラットフォームです。server-onlyのAI provider境界、再開可能な学習session、server-authoritativeな試験、retry-safeなmutation、テスト用の決定論的AI provider、Playwright、clean-room CI検証を備えています。
 
@@ -112,7 +128,8 @@ Next.jsのバイリンガルportal／CMSと、Pythonによる有限RSS/Atom inge
 ---
 
 ### Smart Feedback API
-**AIによるサポートチケット分類API — プロトタイプ**
+
+**AIによるサポートチケット分類API**
 
 サポートチケットの感情分析、カテゴリ分類、優先度判定、構造化JSON出力、ローカルLLM実行を行うRESTプロトタイプです。
 
@@ -123,7 +140,8 @@ Next.jsのバイリンガルportal／CMSと、Pythonによる有限RSS/Atom inge
 ---
 
 ### Local RAG Assistant
-**オフライン文書アシスタント — プロトタイプ**
+
+**オフライン文書アシスタント**
 
 PDFをローカル環境でプライベートに分析するプロトタイプです。チャンク分割、Embedding、ベクトル検索、参照元付き回答、ローカルLLM推論を実装しています。
 

@@ -1,7 +1,7 @@
-# Gyliardson Keitison | Desenvolvedor de Software | Full Stack, Automação & IA Aplicada
+﻿# Gyliardson Keitison | Desenvolvedor de Software | Full Stack, Automação & IA Aplicada
 
 <div align="center">
-  <img src="profile-banner.jpg" alt="Gyliardson Keitison | Desenvolvedor de Software | Full Stack, Automação & IA Aplicada" width="100%">
+  <img src="profile-banner.gif" alt="Gyliardson Keitison | Desenvolvedor de Software / Full Stack · Automação · IA Aplicada" width="100%">
 </div>
 
 <div align="center">
@@ -46,6 +46,7 @@ Em experiências profissionais e projetos pessoais, atuo em todo o ciclo de entr
 ## Projetos em destaque
 
 ### MangaSensei
+
 **Workspace local-first para estudo de japonês com mangás**
 
 Aplicação orientada à privacidade que preserva as páginas originais do mangá enquanto executa OCR e análise linguística determinística localmente. A arquitetura inclui leitor em React, API FastAPI, fila PostgreSQL, workers, autorização baseada em capabilities, Sudachi/JMdict, enriquecimento opcional com Gemini, Docker Compose, testes full-stack, CI e fronteiras explícitas de segurança e privacidade.
@@ -56,19 +57,33 @@ Aplicação orientada à privacidade que preserva as páginas originais do mang�
 
 ---
 
-### Threadwire
-**Controlador local de runtime & tooling para desenvolvimento**
+### L'Mere Studio
+
+**SaaS Multi-Tenant para Confeitarias**
 
 MVP ativo escrito em TypeScript/Node.js 24 que supervisiona o runtime legítimo do ChatGPT Classic via CDP, com roteamento de conversas, execução serializada de turnos, recuperação de sessão/cold start, streaming conservador, reconciliação da resposta final e API HTTP/SSE localhost. Projeto independente e não oficial.
 
 `TypeScript` · `Node.js 24` · `CDP` · `HTTP/SSE` · `Testes`
 
-[**Código-fonte**](https://github.com/Gyliardson/threadwire)
+[**Demo**](https://lmere-studio.vercel.app) · [**Vídeo**](https://youtu.be/XpgxfHBhJoI)
+
+---
+
+### Little Mere News
+
+**Portal de notícias automatizado com IA**
+
+Plataforma bilíngue de notícias com coleta em Python, sumarização/tradução por LLM, portal público e CMS em Next.js, Supabase/PostgreSQL e arquitetura híbrida local/cloud para processamento em lote.
+
+`Next.js` · `Python` · `Supabase` · `Llama 3` · `Docker`
+
+[**Demo**](https://little-mere-news.onrender.com/en) · [**Código-fonte**](https://github.com/Gyliardson/little-mere-news)
 
 ---
 
 ### FinanceFlow
-**Gestão financeira, automação & correção de dados**
+
+**Gestão Financeira, Automação & OCR**
 
 Aplicativo React Native com backend FastAPI focado em correção sob retries e falhas, combinando PostgreSQL RLS, semântica monetária decimal exata, idempotência durável, armazenamento privado de comprovantes, fronteiras de OCR/IA, reconciliação de resultados ambíguos, CI determinístico e uma camada independente de verificação de confiança.
 
@@ -79,7 +94,8 @@ Aplicativo React Native com backend FastAPI focado em correção sob retries e f
 ---
 
 ### StudyFlash AI
-**Plataforma de estudo assistida por IA com garantias determinísticas**
+
+**Plataforma de estudo ativo com IA**
 
 Plataforma Full Stack com Next.js, FastAPI, PostgreSQL/Prisma, autenticação Clerk, fronteira server-only para o provedor de IA, sessões de estudo retomáveis, provas com estado autoritativo no servidor, mutações seguras sob retry, provider de IA determinístico para testes, Playwright e validação clean-room em CI.
 
@@ -112,7 +128,8 @@ Portal bilíngue e CMS em Next.js com ingestão finita de RSS/Atom em Python, va
 ---
 
 ### Smart Feedback API
-**Classificação de chamados com IA — Protótipo**
+
+**Classificação de chamados com IA**
 
 Protótipo REST para triagem automática de tickets de suporte, com análise de sentimento, categorização, priorização, saída JSON estruturada e execução de LLM local.
 
@@ -123,7 +140,8 @@ Protótipo REST para triagem automática de tickets de suporte, com análise de 
 ---
 
 ### Local RAG Assistant
-**Assistente offline para documentos — Protótipo**
+
+**Assistente offline para documentos**
 
 Protótipo local para análise privada de PDFs com chunking, embeddings, recuperação vetorial, respostas com referência às fontes e inferência por LLM local.
 

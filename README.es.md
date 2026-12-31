@@ -1,7 +1,7 @@
-# Gyliardson Keitison | Desarrollador de Software | Full Stack, Automatización e IA Aplicada
+﻿# Gyliardson Keitison | Desarrollador de Software | Full Stack, Automatización e IA Aplicada
 
 <div align="center">
-  <img src="profile-banner.jpg" alt="Gyliardson Keitison | Desarrollador de Software | Full Stack, Automatización e IA Aplicada" width="100%">
+  <img src="profile-banner.gif" alt="Gyliardson Keitison | Desarrollador de Software / Full Stack · Automatización · IA Aplicada" width="100%">
 </div>
 
 <div align="center">
@@ -46,6 +46,7 @@ En el trabajo profesional y en proyectos personales participo en todo el ciclo d
 ## Proyectos destacados
 
 ### MangaSensei
+
 **Workspace local-first para estudiar japonés con manga**
 
 Aplicación orientada a la privacidad que conserva las páginas originales del manga mientras ejecuta OCR y análisis lingüístico determinista de forma local. La arquitectura incluye lector React, API FastAPI, cola PostgreSQL, workers, autorización basada en capabilities, Sudachi/JMdict, enriquecimiento opcional con Gemini, Docker Compose, pruebas full-stack, CI y límites explícitos de seguridad y privacidad.
@@ -56,19 +57,33 @@ Aplicación orientada a la privacidad que conserva las páginas originales del m
 
 ---
 
-### Threadwire
-**Controlador local de runtime y tooling para desarrollo**
+### L'Mere Studio
+
+**SaaS Multi-Tenant para Pastelerías**
 
 MVP activo escrito en TypeScript/Node.js 24 que supervisa el runtime legítimo de ChatGPT Classic mediante CDP, con enrutamiento de conversaciones, ejecución serializada de turnos, recuperación de sesión/cold start, streaming conservador, reconciliación de la respuesta final y API HTTP/SSE localhost. Proyecto independiente y no oficial.
 
 `TypeScript` · `Node.js 24` · `CDP` · `HTTP/SSE` · `Pruebas`
 
-[**Código fuente**](https://github.com/Gyliardson/threadwire)
+[**Demo**](https://lmere-studio.vercel.app) · [**Video**](https://youtu.be/XpgxfHBhJoI)
+
+---
+
+### Little Mere News
+
+**Portal de noticias automatizado con IA**
+
+Plataforma bilingüe de noticias con recolección en Python, resumen/traducción mediante LLM, portal público y CMS en Next.js, Supabase/PostgreSQL y una arquitectura híbrida local/cloud para procesamiento por lotes.
+
+`Next.js` · `Python` · `Supabase` · `Llama 3` · `Docker`
+
+[**Demo**](https://little-mere-news.onrender.com/en) · [**Código fuente**](https://github.com/Gyliardson/little-mere-news)
 
 ---
 
 ### FinanceFlow
-**Gestión financiera, automatización y corrección**
+
+**Gestión Financiera, Automatización & OCR**
 
 Aplicación React Native con backend FastAPI enfocada en la corrección ante reintentos y fallos, combinando PostgreSQL RLS, semántica monetaria decimal exacta, idempotencia durable, almacenamiento privado de recibos, límites explícitos para OCR/IA, reconciliación de resultados ambiguos, CI determinista y una capa independiente de verificación de confianza.
 
@@ -79,7 +94,8 @@ Aplicación React Native con backend FastAPI enfocada en la corrección ante rei
 ---
 
 ### StudyFlash AI
-**Plataforma de estudio asistida por IA con garantías deterministas**
+
+**Plataforma de estudio activo con IA**
 
 Plataforma Full Stack con Next.js, FastAPI, PostgreSQL/Prisma, autenticación Clerk, límite server-only para el proveedor de IA, sesiones de estudio reanudables, exámenes con estado autoritativo en el servidor, mutaciones seguras ante reintentos, proveedor de IA determinista para pruebas, Playwright y validación clean-room en CI.
 
@@ -112,7 +128,8 @@ Portal bilingüe y CMS en Next.js con ingestión finita de RSS/Atom en Python, v
 ---
 
 ### Smart Feedback API
-**Clasificación de tickets con IA — Prototipo**
+
+**Clasificación de tickets con IA**
 
 Prototipo REST para clasificación automática de tickets de soporte, con análisis de sentimiento, categorización, priorización, salida JSON estructurada y ejecución local de LLM.
 
@@ -123,7 +140,8 @@ Prototipo REST para clasificación automática de tickets de soporte, con análi
 ---
 
 ### Local RAG Assistant
-**Asistente offline para documentos — Prototipo**
+
+**Asistente offline para documentos**
 
 Prototipo local para analizar PDFs de forma privada con chunking, embeddings, recuperación vectorial, respuestas con referencias a las fuentes e inferencia mediante LLM local.
 

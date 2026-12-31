@@ -1,7 +1,7 @@
-# Gyliardson Keitison | Software Developer | Full Stack, Automation & Applied AI
+﻿# Gyliardson Keitison | Software Developer | Full Stack, Automation & Applied AI
 
 <div align="center">
-  <img src="profile-banner.jpg" alt="Gyliardson Keitison | Software Developer | Full Stack, Automation & Applied AI" width="100%">
+  <img src="profile-banner.gif" alt="Gyliardson Keitison | Software Developer / Full Stack · Automation · Applied AI" width="100%">
 </div>
 
 <div align="center">
@@ -46,6 +46,7 @@ Across professional work and personal projects, I operate through the complete d
 ## Highlighted projects
 
 ### MangaSensei
+
 **Local-first Japanese manga study workspace**
 
 A privacy-oriented reading and language-study application that preserves original manga pages while running OCR and deterministic linguistic analysis locally. The architecture includes a React reader, FastAPI API, PostgreSQL queue, worker processing, capability-based authorization, Sudachi/JMdict integration, optional Gemini enrichment, Docker Compose, full-stack tests, CI, and explicit privacy/security boundaries.
@@ -56,19 +57,33 @@ A privacy-oriented reading and language-study application that preserves origina
 
 ---
 
-### Threadwire
-**Local Runtime Controller & Developer Tooling**
+### L'Mere Studio
+
+**Multi-Tenant SaaS for Bakeries**
 
 Active MVP local controller written in TypeScript/Node.js 24 that supervises the legitimate ChatGPT Classic runtime through CDP, with conversation routing, serialized turn execution, session/cold-start recovery, conservative response streaming, final-response reconciliation, and a localhost HTTP/SSE API. Independent and unofficial project.
 
 `TypeScript` · `Node.js 24` · `CDP` · `HTTP/SSE` · `Testing`
 
-[**Source Code**](https://github.com/Gyliardson/threadwire)
+[**Live Demo**](https://lmere-studio.vercel.app) · [**Demo Video**](https://youtu.be/XpgxfHBhJoI)
+
+---
+
+### Little Mere News
+
+**AI-Automated Technology News Portal**
+
+Bilingual news platform with Python-based collection, LLM summarization/translation, a Next.js public portal and CMS, Supabase/PostgreSQL, and a hybrid local/cloud batch-processing architecture.
+
+`Next.js` · `Python` · `Supabase` · `Llama 3` · `Docker`
+
+[**Live Demo**](https://little-mere-news.onrender.com/en) · [**Source Code**](https://github.com/Gyliardson/little-mere-news)
 
 ---
 
 ### FinanceFlow
-**Financial Management, Automation & Correctness**
+
+**Financial Management, Automation & OCR**
 
 React Native application with a FastAPI backend focused on correctness under retries and failure, combining PostgreSQL RLS, exact decimal money semantics, durable idempotency, private receipt storage, OCR/AI boundaries, ambiguous-outcome reconciliation, deterministic CI, and an independent trust-verification layer.
 
@@ -79,7 +94,8 @@ React Native application with a FastAPI backend focused on correctness under ret
 ---
 
 ### StudyFlash AI
-**AI-Assisted Study Platform with Deterministic Guarantees**
+
+**AI-Powered Active Study Platform**
 
 Full Stack study platform with Next.js, FastAPI, PostgreSQL/Prisma, Clerk authentication, server-only AI provider boundaries, resumable study sessions, server-authoritative exams, retry-safe mutations, deterministic AI test providers, Playwright coverage, and clean-room CI validation.
 
@@ -112,7 +128,8 @@ Bilingual Next.js portal and CMS backed by finite Python RSS/Atom ingestion, str
 ---
 
 ### Smart Feedback API
-**AI Ticket Classification API — Prototype**
+
+**AI Ticket Classification API**
 
 REST prototype for automated support-ticket triage, including sentiment analysis, categorization, prioritization, structured JSON output, and local LLM execution.
 
@@ -123,7 +140,8 @@ REST prototype for automated support-ticket triage, including sentiment analysis
 ---
 
 ### Local RAG Assistant
-**Offline Document Assistant — Prototype**
+
+**Offline Document Assistant**
 
 Local prototype for private PDF analysis with chunking, embeddings, vector retrieval, source-aware answers, and local LLM inference.
 
